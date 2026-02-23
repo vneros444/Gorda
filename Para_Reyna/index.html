@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Orgulloso de Ti 💛</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="contenido">
+        <h1>Estoy Orgulloso de Ti ✨</h1>
+        <p>Cada paso que das demuestra lo increíble que eres</p>
+        <button onclick="mostrarSeccion('mensaje')" class="btn">
+            Descubre lo que siento 💛
+        </button>
+    </div>
+</header>
+
+<nav>
+    <button onclick="mostrarSeccion('mensaje')">💌 Mensaje</button>
+    <button onclick="mostrarSeccion('galeria')">📸 Ella</button>
+    <button onclick="mostrarSeccion('inspiracion')">🌟 Inspiración</button>
+</nav>
+
+<section id="mensaje" class="seccion">
+    <h2>Mi Admiración Por Ti</h2>
+    <p>Me siento profundamente orgulloso de la mujer fuerte que eres.</p>
+    <p>Cada día te esfuerzas por crecer, por aprender y superarte.</p>
+    <p>No todos tienen esa disciplina y esa luz interior que tú tienes.</p>
+    <p>Tus padres deben sentirse inmensamente orgullosos…</p>
+    <p>Y estoy seguro que tu papá desde el cielo sonríe viendo todo lo que logras ✨</p>
+    <p class="fuerte">Nunca te rindas. El mundo necesita tu grandeza.</p>
+</section>
+
+<section id="galeria" class="seccion">
+    <h2>Tu Luz ✨</h2>
+    <div class="galeria">
+        <div class="foto">
+            <img src="img/ella1.jpg" onclick="abrirModal(this)">
+        </div>
+        <div class="foto">
+            <img src="img/ella2.jpg" onclick="abrirModal(this)">
+        </div>
+        <div class="foto">
+            <img src="img/ella3.jpg" onclick="abrirModal(this)">
+        </div>
+        <div class="foto">
+            <img src="img/ella4.jpg" onclick="abrirModal(this)">
+        </div>
+    </div>
+</section>
+
+<section id="inspiracion" class="seccion">
+    <h2>Eres Inspiración 🌟</h2>
+    <div class="tarjetas">
+        <div class="card">
+            <h3>Disciplina</h3>
+            <p>Trabajas en silencio, pero tus resultados hablan fuerte.</p>
+        </div>
+        <div class="card">
+            <h3>Fuerza</h3>
+            <p>Has superado cosas que muchos no podrían soportar.</p>
+        </div>
+        <div class="card">
+            <h3>Corazón</h3>
+            <p>A pesar de todo, sigues siendo noble y dulce.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Siempre orgulloso de ti 💛</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal" onclick="cerrarModal()">
+    <img id="imagenModal">
+</div>
+
+<!-- MUSICA -->
+<audio id="musica" autoplay loop playsinline>
+    <source src="assets/WhatsApp Audio 2026-02-22 at 11.50.22 PM.mp4" type="audio/mpeg">
+</audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>
